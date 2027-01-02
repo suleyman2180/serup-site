@@ -5,7 +5,10 @@ SerUP yazılım ekosistemini ve dijital çözümlerini tanıtan Türkçe, tek sa
 ## Dosyalar
 
 - [index.html](index.html): HTML, CSS ve JavaScript ile hazırlanan ana sayfa.
-- [logo.jpg](logo.jpg): site logosu.
+- [logo.jpg](logo.jpg): siyah zemin üzerinde beyaz SerUP amblemi.
+- [assets/brand/serup-emblem.png](assets/brand/serup-emblem.png): amblemin özgün PNG dosyası ve paylaşım görseli.
+- [favicon.ico](favicon.ico) ve [favicon-32.png](favicon-32.png): tarayıcı sekmesi ikonları.
+- [apple-touch-icon.png](apple-touch-icon.png): 180×180 mobil ana ekran ikonu.
 
 ## Yerel önizleme
 
@@ -19,4 +22,7 @@ Tarayıcıdan http://127.0.0.1:8080/ adresini açın. Bazı yazı tipleri ve kü
 
 ## Kapsam
 
-Bu depo tanıtım arayüzüdür; ürünlerin arka uçları, kimlik hizmetleri veya gerçek API anahtarları bu iki dosyadan sağlanmış sayılmaz. Canlı site: https://www.serup.com.tr/ . GitHub'daki kaynak ile canlı sunucunun aynı sürümde olduğu ayrıca doğrulanmalıdır. Bu belge canlı sunucuda değişiklik yapmaz.
+Bu depo tanıtım arayüzüdür; ürünlerin arka uçları, kimlik hizmetleri veya gerçek API anahtarları bu dosyalardan sağlanmış sayılmaz. Canlı site: https://www.serup.com.tr/ . GitHub'daki kaynak ile canlı sunucunun aynı sürümde olduğu ayrıca doğrulanmalıdır. Bu belge canlı sunucuda değişiklik yapmaz.
+
+SerUP amblemi güncellenirken ürünlerin kendi logoları korunur. Sunucuya dağıtımda HTML ile yukarıdaki görseller birlikte aktarılmalıdır. Eski `logo.jpg` yolu uyumluluk için korunur; sayfadaki sürüm parametresi tarayıcının eski logoyu kullanmasını önler.
+
